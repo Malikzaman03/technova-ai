@@ -3,52 +3,62 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="TechNova AI - creative digital services for growing businesses.">
-<title>TechNova AI | Digital Services</title>
+<meta name="description" content="Explore TechNova AI digital services, sample work and order directly on WhatsApp.">
+<title>TechNova AI | Services & Portfolio</title>
 <style>
 :root{--bg:#061226;--panel:#0d2340;--line:#17608a;--cyan:#19dafa;--purple:#a45cff;--text:#f5f8ff;--muted:#c0cde0}
 *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 80% 10%,#174477,transparent 35%),var(--bg);color:var(--text);font:16px/1.6 Arial,sans-serif}
 a{color:inherit;text-decoration:none}.wrap{width:min(1100px,92%);margin:auto}
 header{position:sticky;top:0;background:#061226ee;border-bottom:1px solid var(--line);z-index:5}
 nav{min-height:70px;display:flex;align-items:center;justify-content:space-between;gap:15px;flex-wrap:wrap}
-.logo{font-size:1.4rem;font-weight:900}.logo b,.grad{color:var(--cyan)}.links{display:flex;gap:18px;color:var(--muted);font-weight:bold}
-.hero{padding:68px 0;display:grid;grid-template-columns:1.1fr .9fr;gap:30px;align-items:center}
+.logo{font-size:1.4rem;font-weight:900}.logo b,.grad{color:var(--cyan)}.links{display:flex;gap:17px;color:var(--muted);font-weight:bold}
+.hero{padding:66px 0;display:grid;grid-template-columns:1.1fr .9fr;gap:30px;align-items:center}
 .pill{border:1px solid #0785ad;border-radius:30px;padding:7px 13px;color:#a5efff;font-size:.8rem;font-weight:bold}
-h1{font-size:clamp(2.5rem,6vw,4.5rem);line-height:1.05;letter-spacing:-2px;margin:22px 0}
+h1{font-size:clamp(2.4rem,6vw,4.5rem);line-height:1.05;letter-spacing:-2px;margin:22px 0}
 .grad{background:linear-gradient(90deg,var(--cyan),var(--purple));color:transparent;background-clip:text}
 .lead{font-size:1.1rem;color:var(--muted)}
-.btn{display:inline-block;margin:10px 8px 0 0;padding:12px 19px;border-radius:28px;background:linear-gradient(90deg,var(--cyan),var(--purple));color:#061226;font-weight:bold}
+.btn{display:inline-block;margin:9px 7px 0 0;padding:12px 19px;border-radius:28px;background:linear-gradient(90deg,var(--cyan),var(--purple));color:#061226;font-weight:bold}
 .btn.alt{background:#102b4b;color:white;border:1px solid var(--line)}
-.visual,.card,.banner{border:1px solid var(--line);border-radius:18px;background:linear-gradient(145deg,#12345a,#09172c);overflow:hidden}
+.visual,.card,.banner,.demo-box{border:1px solid var(--line);border-radius:18px;background:linear-gradient(145deg,#12345a,#09172c);overflow:hidden}
 .visual{padding:25px}.robot{text-align:center;font-size:5rem}
-.tiles,.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+.tiles,.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
 .tile{background:#091a30;border:1px solid #24527c;border-radius:12px;padding:14px;text-align:center;color:#c9f4ff;font-weight:bold}
 section{padding:42px 0}.section-title{text-align:center;font-size:clamp(1.8rem,4vw,2.6rem)}
-.grid{grid-template-columns:repeat(2,1fr)}.thumb{height:125px;display:grid;place-items:center;font-size:3rem;background:linear-gradient(135deg,#07547a,#492c80)}
-.inside{padding:20px}.inside p{color:var(--muted)}.tag{color:#8beeff;font-size:.75rem;font-weight:bold;text-transform:uppercase}
-.price{font-size:1.05rem;color:#9cefff;font-weight:bold}.banner{text-align:center;padding:28px}
-.about{max-width:850px;margin:auto;color:var(--muted)}footer{border-top:1px solid var(--line);padding:25px 0;color:var(--muted);margin-top:25px}
-@media(max-width:720px){.hero{grid-template-columns:1fr;padding:42px 0}.grid{grid-template-columns:1fr}.links{gap:11px;font-size:.88rem}}
+.grid{grid-template-columns:repeat(2,1fr)}.inside{padding:20px}.inside p,.muted{color:var(--muted)}
+.tag{color:#8beeff;font-size:.75rem;font-weight:bold;text-transform:uppercase;letter-spacing:1px}
+.price{font-size:1.02rem;color:#9cefff;font-weight:bold}
+.demo-wrap{padding:18px;background:#08172b;border-top:1px solid #24527c}
+.demo-label{font-size:.78rem;color:#8beeff;font-weight:bold;text-transform:uppercase;letter-spacing:1px;margin-bottom:10px}
+.social-demo{background:#f7f8fc;color:#17223b;border-radius:13px;padding:16px;min-height:220px;display:flex;flex-direction:column;justify-content:space-between}
+.social-top{font-size:.75rem;font-weight:bold;color:#52627e}.social-title{font-size:1.7rem;line-height:1.1;font-weight:900}.social-accent{color:#6753d9}.social-foot{font-size:.72rem;font-weight:bold;letter-spacing:1px}
+.content-demo{background:#f5f7fb;color:#19243b;border-radius:13px;padding:16px}.content-demo h4{margin:0 0 8px}.content-demo p{font-size:.88rem;color:#536079;margin:6px 0}
+.web-demo{background:#f4f7fb;color:#17243d;border-radius:13px;overflow:hidden}.web-nav{background:#101e3b;color:white;padding:9px 12px;font-size:.75rem;font-weight:bold;display:flex;justify-content:space-between}.web-hero{padding:19px 13px;background:linear-gradient(120deg,#dffaff,#e9e2ff)}.web-hero strong{font-size:1.35rem;line-height:1.1;display:block}.web-hero p{font-size:.75rem;color:#47536b}.web-cta{display:inline-block;background:#202d56;color:white;padding:6px 10px;border-radius:20px;font-size:.7rem}.web-cards{display:flex;gap:7px;padding:10px}.web-cards span{flex:1;background:white;border:1px solid #dce3ef;border-radius:7px;padding:9px 4px;text-align:center;font-size:.65rem;color:#34415b}
+.video-demo{background:linear-gradient(135deg,#141c3b,#563d92);border-radius:13px;min-height:220px;padding:18px;display:flex;flex-direction:column;justify-content:space-between;text-align:center}.video-screen{font-size:3rem}.video-demo strong{font-size:1.5rem;line-height:1.15}.play{border:1px solid #a9b4ff;border-radius:30px;padding:5px 14px;align-self:center;font-size:.8rem}
+.deliver{padding-left:19px;color:var(--muted);font-size:.92rem}.deliver li{margin:5px 0}
+.banner{text-align:center;padding:28px}.about{max-width:850px;margin:auto;color:var(--muted)}
+footer{border-top:1px solid var(--line);padding:25px 0;color:var(--muted);margin-top:25px}
+@media(max-width:720px){.hero{grid-template-columns:1fr;padding:42px 0}.grid{grid-template-columns:1fr}.links{gap:10px;font-size:.83rem}.social-title{font-size:1.5rem}}
 </style>
 </head>
 <body>
-<header><nav class="wrap"><a class="logo" href="#home">⚡ TechNova <b>AI</b></a><div class="links"><a href="#home">Home</a><a href="#services">Services</a><a href="#about">About</a><a href="#contact">Contact</a></div></nav></header>
+<header><nav class="wrap"><a class="logo" href="#home">⚡ TechNova <b>AI</b></a><div class="links"><a href="#home">Home</a><a href="#services">Services</a><a href="#portfolio">Demo Work</a><a href="#about">About</a><a href="#contact">Contact</a></div></nav></header>
 <main>
 <div id="home" class="wrap hero">
-<div><span class="pill">✦ CREATIVE DIGITAL SERVICES</span><h1>Grow your brand.<br>Work smarter.<br><span class="grad">Go digital.</span></h1>
-<p class="lead">Professional creative and digital solutions to help businesses build their online presence and connect with customers.</p>
-<a class="btn" href="#services">Explore services →</a><a class="btn alt" href="#contact">Contact us</a></div>
-<div class="visual"><div class="robot">🚀</div><h2>Ideas into <span class="grad">impact.</span></h2><div class="tiles"><div class="tile">🎨 Social Media Design</div><div class="tile">✍️ AI Content Writing</div><div class="tile">🌐 Website Design</div><div class="tile">🎬 Video Editing</div></div></div>
+<div><span class="pill">✦ CREATIVE DIGITAL SERVICES</span><h1>Make your brand<br>stand out <span class="grad">online.</span></h1>
+<p class="lead">Explore our services, view sample demos and choose the digital support your business needs. Message us to discuss your project and get a custom quote.</p>
+<a class="btn" href="#portfolio">View Demo Work →</a><a class="btn alt" href="#services">Explore Services</a></div>
+<div class="visual"><div class="robot">🚀</div><h2>Your ideas. Our <span class="grad">digital skills.</span></h2><div class="tiles"><div class="tile">🎨 Social Media Design</div><div class="tile">✍️ Content Writing</div><div class="tile">🌐 Website Design</div><div class="tile">🎬 Video Editing</div></div></div>
 </div>
-<section id="services" class="wrap"><h2 class="section-title">Our <span class="grad">Services</span></h2><p class="lead" style="text-align:center">Choose a service and tell us what you need. We'll discuss your project and provide a custom quote.</p>
+<section id="services" class="wrap"><h2 class="section-title">Choose Your <span class="grad">Service</span></h2><p class="lead" style="text-align:center">See what each service includes, then order directly through WhatsApp.</p>
 <div class="grid">
-<article class="card"><div class="thumb">🎨</div><div class="inside"><span class="tag">Design</span><h3>Social Media Design</h3><p>Eye-catching Facebook and Instagram posts, banners, promotional creatives and ad designs.</p><p class="price">Pricing: Custom quote</p><a class="btn" href="https://wa.me/923267403980?text=Hello%20TechNova%20AI%2C%20I%20am%20interested%20in%20Social%20Media%20Design.">Order on WhatsApp →</a></div></article>
-<article class="card"><div class="thumb">✍️</div><div class="inside"><span class="tag">Writing</span><h3>AI Content Writing</h3><p>Articles, social captions, product descriptions and helpful website content, reviewed for clarity.</p><p class="price">Pricing: Custom quote</p><a class="btn" href="https://wa.me/923267403980?text=Hello%20TechNova%20AI%2C%20I%20am%20interested%20in%20AI%20Content%20Writing.">Order on WhatsApp →</a></div></article>
-<article class="card"><div class="thumb">🌐</div><div class="inside"><span class="tag">Web</span><h3>Website Design</h3><p>Modern, mobile-friendly business websites and landing pages to present your services online.</p><p class="price">Pricing: Custom quote</p><a class="btn" href="https://wa.me/923267403980?text=Hello%20TechNova%20AI%2C%20I%20am%20interested%20in%20Website%20Design.">Order on WhatsApp →</a></div></article>
-<article class="card"><div class="thumb">🎬</div><div class="inside"><span class="tag">Video</span><h3>Video Editing</h3><p>Reels, YouTube Shorts and promotional videos edited to help your content stand out.</p><p class="price">Pricing: Custom quote</p><a class="btn" href="https://wa.me/923267403980?text=Hello%20TechNova%20AI%2C%20I%20am%20interested%20in%20Video%20Editing.">Order on WhatsApp →</a></div></article>
+<article class="card"><div class="inside"><span class="tag">01 · Design</span><h3>Social Media Design</h3><p>Create a consistent, professional look for your social media pages.</p><ul class="deliver"><li>Facebook and Instagram posts</li><li>Promotional banners and ad creatives</li><li>Brand colours and visual consistency</li></ul><p class="price">Custom quote based on your requirements</p><a class="btn" href="https://wa.me/923267403980?text=Hello%20TechNova%20AI%2C%20I%20want%20to%20order%20Social%20Media%20Design.%20Please%20share%20the%20next%20steps.">Order This Service →</a></div><div class="demo-wrap"><div class="demo-label">Sample design demo</div><div class="social-demo"><div class="social-top">YOUR BRAND · SOCIAL POST</div><div><div class="social-title">GROW YOUR<br><span class="social-accent">BUSINESS</span><br>ONLINE.</div><div style="font-size:.78rem;margin-top:8px">Creative ideas. Strong first impressions.</div></div><div class="social-foot">CREATE • CONNECT • GROW</div></div></div></article>
+<article class="card"><div class="inside"><span class="tag">02 · Writing</span><h3>AI Content Writing</h3><p>Clear, engaging written content shaped around your audience and goals.</p><ul class="deliver"><li>Website articles and blog posts</li><li>Social media captions</li><li>Product descriptions and ad copy</li></ul><p class="price">Custom quote based on word count and brief</p><a class="btn" href="https://wa.me/923267403980?text=Hello%20TechNova%20AI%2C%20I%20want%20to%20order%20AI%20Content%20Writing.%20Please%20share%20the%20next%20steps.">Order This Service →</a></div><div class="demo-wrap"><div class="demo-label">Sample content demo</div><div class="content-demo"><span style="font-size:.68rem;color:#6c58d8;font-weight:bold">SAMPLE PRODUCT DESCRIPTION</span><h4>Make Every Day More Productive</h4><p>Meet a simple everyday essential designed to help you stay organised, focus on what matters and make more room for your goals.</p><hr style="border:0;border-top:1px solid #dce2ed"><span style="font-size:.68rem;color:#6c58d8;font-weight:bold">SAMPLE SOCIAL CAPTION</span><p>Small steps can lead to big progress. ✨ What is one goal you're working on this week?</p></div></div></article>
+<article class="card"><div class="inside"><span class="tag">03 · Web</span><h3>Website Design</h3><p>Present your business online with a clean, responsive website that works on mobile.</p><ul class="deliver"><li>Business websites and landing pages</li><li>Service, about and contact sections</li><li>WhatsApp contact and enquiry buttons</li></ul><p class="price">Custom quote based on pages and features</p><a class="btn" href="https://wa.me/923267403980?text=Hello%20TechNova%20AI%2C%20I%20want%20to%20order%20Website%20Design.%20Please%20share%20the%20next%20steps.">Order This Service →</a></div><div class="demo-wrap"><div class="demo-label">Sample website demo</div><div class="web-demo"><div class="web-nav"><span>YOUR BRAND</span><span>HOME　 SERVICES　 CONTACT</span></div><div class="web-hero"><strong>A Better Way<br>to Grow Your Business</strong><p>Show customers what makes your business special.</p><span class="web-cta">GET IN TOUCH</span></div><div class="web-cards"><span>Our Services</span><span>About Us</span><span>Contact</span></div></div></div></article>
+<article class="card"><div class="inside"><span class="tag">04 · Video</span><h3>Video Editing</h3><p>Turn your ideas and footage into engaging short-form videos for social platforms.</p><ul class="deliver"><li>Instagram Reels and YouTube Shorts</li><li>Promotional and business videos</li><li>Captions, cuts and music placement</li></ul><p class="price">Custom quote based on video length and edits</p><a class="btn" href="https://wa.me/923267403980?text=Hello%20TechNova%20AI%2C%20I%20want%20to%20order%20Video%20Editing.%20Please%20share%20the%20next%20steps.">Order This Service →</a></div><div class="demo-wrap"><div class="demo-label">Sample video concept demo</div><div class="video-demo"><div class="video-screen">▶️</div><div><strong>YOUR BRAND.<br>YOUR STORY.</strong><div style="font-size:.8rem;color:#d7d8ff;margin-top:7px">A short promotional video concept</div></div><span class="play">REELS / SHORTS STYLE</span></div><p class="muted" style="font-size:.75rem;margin:8px 0 0">Illustrative preview only — not a playable video sample.</p></div></article>
 </div></section>
-<section id="about" class="wrap"><div class="banner about"><h2>About <span class="grad">TechNova AI</span></h2><p>TechNova AI helps individuals, creators and businesses with practical digital services. Our goal is to make quality design, content and technology more accessible through clear communication and reliable work.</p><p><b>Our approach:</b> Understand your goal, agree on the project scope, then create a solution that fits your needs.</p></div></section>
-<section id="contact" class="wrap"><div class="banner"><h2>Ready to start a project?</h2><p class="lead">Send us a message on WhatsApp to discuss your requirements and receive a custom quote.</p><a class="btn" href="https://wa.me/923267403980?text=Hello%20TechNova%20AI%2C%20I%20would%20like%20to%20discuss%20a%20project.">Chat on WhatsApp →</a></div></section>
+<section id="portfolio" class="wrap"><div class="banner"><h2>Explore our <span class="grad">demo portfolio</span></h2><p class="lead">The examples above are illustrative design and content previews to show the type of work we can create. Final work is customised to your brand and project brief.</p><a class="btn" href="https://wa.me/923267403980?text=Hello%20TechNova%20AI%2C%20I%20have%20seen%20your%20demo%20portfolio%20and%20would%20like%20to%20discuss%20a%20project.">Discuss Your Project →</a></div></section>
+<section id="about" class="wrap"><div class="banner about"><h2>About <span class="grad">TechNova AI</span></h2><p>TechNova AI provides practical digital services for creators, individuals and businesses. We focus on clear communication, thoughtful design and content that supports your goals.</p><p><b>How it works:</b> Choose a service, message us with your requirements, review the quote and project details, then confirm your order.</p></div></section>
+<section id="contact" class="wrap"><div class="banner"><h2>Ready to start?</h2><p class="lead">Tell us what you need and we'll discuss the best way to move forward.</p><a class="btn" href="https://wa.me/923267403980?text=Hello%20TechNova%20AI%2C%20I%20would%20like%20to%20start%20a%20project.">Chat on WhatsApp →</a></div></section>
 </main>
 <footer><div class="wrap">© <span id="year"></span> TechNova AI · Innovate • Learn • Grow</div></footer>
 <script>document.getElementById('year').textContent=new Date().getFullYear();</script>
