@@ -24,7 +24,7 @@ jobs:
       - name: Generate daily article
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-        run: python generate_article.py
+        run: run: python generate_article.py/generate_article
 
       - name: Commit and push article
         run: |
